@@ -47,7 +47,8 @@
 	    ],
 	    "autoformat_ignore":
 	    [
-	        "E309"
+	        "E309",
+                "E501"
 	    ],
 
 	}
