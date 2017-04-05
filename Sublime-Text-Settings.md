@@ -19,3 +19,37 @@
     { "keys": ["ctrl+shift+keypad3"], "command": "toggle_setting", "args": {"setting": "word_wrap"}}
 ]
 ```
+
+## Project Settings
+```
+{
+	"build_systems":
+	[
+		{
+			"file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
+			"name": "Anaconda Python Builder",
+			"selector": "source.python",
+			"shell_cmd": "\"python\" -u \"$file\""
+		}
+	],
+	"folders":
+	[
+		{
+			"path": "/Users/maxbender/Documents/GitHub/nexnest"
+		}
+	],
+	"settings":
+	{
+		"pep8_ignore":
+	    [
+	        "E309",
+	        "E501"
+	    ],
+	    "autoformat_ignore":
+	    [
+	        "E309"
+	    ],
+
+	}
+}
+```
