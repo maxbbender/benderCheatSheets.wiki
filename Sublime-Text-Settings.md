@@ -1,13 +1,13 @@
 ## Preferences.sublime-settings User
 ```
 {
-	"font_size": 13,
-	"ignored_packages":
-	[
-		"Vintage"
-	],
-	"translate_tabs_to_spaces": true,
-	"word_wrap": true
+    "font_size": 13,
+    "ignored_packages":
+    [
+        "Vintage"
+    ],
+    "translate_tabs_to_spaces": true,
+    "word_wrap": true
 }
 ```
 
