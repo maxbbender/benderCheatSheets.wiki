@@ -16,7 +16,8 @@
 [
     { "keys": ["ctrl+v"], "command": "paste_and_indent" },
     { "keys": ["ctrl+shift+v"], "command": "paste" },
-    { "keys": ["ctrl+shift+keypad3"], "command": "toggle_setting", "args": {"setting": "word_wrap"}}
+    { "keys": ["ctrl+shift+keypad3"], "command": "toggle_setting", "args": {"setting": "word_wrap"}},
+    { "keys": ["keypad9"], "command": "close_all" },
 ]
 ```
 
