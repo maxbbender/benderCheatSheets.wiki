@@ -36,22 +36,27 @@
 	"folders":
 	[
 		{
-			"path": "/Users/maxbender/Documents/GitHub/nexnest"
+			"path": "/home/benderm/Github/nexnest"
 		}
 	],
 	"settings":
 	{
+		"autoformat_ignore":
+		[
+			"E309",
+			"E501",
+                        "W292"
+		],
+		"complete_parameters": true,
 		"pep8_ignore":
-	    [
-	        "E309",
-	        "E501"
-	    ],
-	    "autoformat_ignore":
-	    [
-	        "E309",
-                "E501"
-	    ],
-
+		[
+			"E309",
+			"E501",
+                        "W292"
+		],
+		"tab_size": 4,
+		"translate_tab_to_spaces": true,
+                "ensure_newline_at_eof_on_save": true
 	}
 }
 ```
