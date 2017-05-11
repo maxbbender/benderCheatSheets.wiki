@@ -45,14 +45,16 @@
 		[
 			"E309",
 			"E501",
-                        "W292"
+                        "W292",
+                        "E712"
 		],
 		"complete_parameters": true,
 		"pep8_ignore":
 		[
 			"E309",
 			"E501",
-                        "W292"
+                        "W292",
+                        "E712"
 		],
 		"tab_size": 4,
 		"translate_tab_to_spaces": true,
